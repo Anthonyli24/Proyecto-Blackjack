@@ -1,4 +1,4 @@
-# Blackjack(2022)
+# Blackjack
 
 ## Descripción del Proyecto
 Este proyecto consiste en el desarrollo de una versión simplificada del clásico juego de cartas **Blackjack**, implementado en C++. El juego permite la participación de hasta 7 jugadores, cada uno compitiendo contra el "dealer" (la casa). Este proyecto fue realizado durante el curso de **Programación I** de la **Universidad Nacional de Costa Rica (UNA)**.
