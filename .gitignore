@@ -1,0 +1,16 @@
+# Build output
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Old Visual Studio files
+.vs/
+x64/
+Debug/
+Release/
+*.user
+
+# Saved games
+partidas/
